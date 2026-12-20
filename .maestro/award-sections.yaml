@@ -1,7 +1,7 @@
 # Home heads each award's books in a year with "<year> (<award>)", e.g. "2026 (Booker Prize)". Run by
 # e2e/award-sections.sh, which also checks the order of headings and books on screen (Maestro can't), so this
 # flow leaves Home at the top.
-appId: com.theseuntaylor.bookawards
+appId: com.theseuntaylor.plaudit
 ---
 - launchApp:
     clearState: true

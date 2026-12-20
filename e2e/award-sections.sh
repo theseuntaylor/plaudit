@@ -22,7 +22,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 [[ $# -eq 2 ]] || { echo "usage: $0 android|ios <device>" >&2; exit 2; }
 PLATFORM=$1 DEVICE=$2
-APP=com.theseuntaylor.bookawards
+APP=com.theseuntaylor.plaudit
 OUT="e2e/artifacts/award-sections/$PLATFORM-$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$OUT"
 OUT_ABS="$PWD/$OUT"

@@ -35,7 +35,7 @@ struct HomeView: View {
                     .refreshable { await model.refresh() }
                 }
             }
-            .navigationTitle("Book Awards")
+            .navigationTitle("Plaudit")
             .toolbar {
                 ToolbarItemGroup(placement: .primaryAction) {
                     AwardFilterMenu()
